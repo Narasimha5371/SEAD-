@@ -1,0 +1,5 @@
+{
+  "name": "SmartAlloc - AI Resource Management",
+  "description": "A smart resource allocation and project management system featuring AI-driven department and employee matching logic, role-based access control, and comprehensive dashboards for HR, PMs, and Employees.",
+  "requestFramePermissions": []
+}
